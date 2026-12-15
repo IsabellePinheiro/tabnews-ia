@@ -20,3 +20,39 @@ li {
   text-transform: uppercase;
   margin: 1rem 0;
 }
+
+.construction {
+  max-width: 40rem;
+  padding: 2rem;
+  text-align: center;
+}
+
+.construction h1 {
+  font-size: 2.5rem;
+  margin: 0 0 1.5rem;
+}
+
+.construction .tagline {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  margin: 0 0 2rem;
+}
+
+.construction .total {
+  font-size: 1.1rem;
+  margin: 0 0 1.5rem;
+}
+
+.construction .total strong {
+  font-size: 1.6rem;
+}
+
+.construction .official-link {
+  color: #0969da;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.construction .official-link:hover {
+  text-decoration: underline;
+}
